@@ -8,7 +8,14 @@ Compressed value storage (CVS) applies basic lossless compression to a matrix su
 - S - is the (int rows, int columns) tuple size of the matrix. 
 
 NDNZ means "number of distinct non-zeroes". NNZ means "number of non-zeroes". In LA, the total number of linear indexes ΣN<sub>g</sub> = NNZ.
-
+```C#
+(
+    List<int> value, 
+    List<List<int>> linearIndex, 
+    MatrixLinearIndexMode linearIndexMode,
+    (int rows, int columns) size
+)
+```
 CVS stores the linear indexes in LA<sub>i</sub> instead of the actual coordinates to save memory. In C# for example, an int is a 32-bit structure, which uses approximately 4 bytes of memory (assuming 8 bits = 1 byte). Coordinates are a pair of two integers (int row, int column), thus using 8 bytes of memory. By converting coordinates to their linear index equivalent, which is an int, the memory use is cut down to 4 bytes instead.
 
 The inclusion of L and S is relevant in the conversion of coordinates to/from their equivalent matrix linear indexes. 
