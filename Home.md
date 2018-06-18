@@ -3,6 +3,7 @@ Provides a library of APIs for working with dense, (DOK) sparse and compressed (
 ## Announcements
 Date | Description
 ---- | -----------
+6/17/2018 | Released v1.2.1.
 12/6/2017 | Released v1.2.0.
 12/5/2017 | Released v1.1.0.
 11/4/2017 | Released v1.0.0.
